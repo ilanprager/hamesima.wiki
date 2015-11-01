@@ -5,7 +5,7 @@ Write an Object Oriented Tetris game:
 * The game must allow shape types to respond differently to keyboard movements
 * The game must allow shape types to have different colors and cool effects
 * Efficiency at this stage is not the most important - the focus is Object Oriented programming in Java
-* All code will be managed in a shared Git repo here
+* All code will be managed in a shared Git repo here - and code review / collaboration will take place through Git
 
 ## Target 1
 The initial target will be a Java Swing application running locally
@@ -15,3 +15,6 @@ The second target will be a web page that communicates with an application serve
 
 ## Target 3
 The third target will be a web page that communicates with an application server - the web page will be used for rendering alone - all logic will be driven by Java on the server
+
+## Target 4
+The fourth target will be to port everything to JavaScript running in the browser, but allowing users to share and track high scores in a cloud database of choice
