@@ -5,6 +5,7 @@ Write an Object Oriented Tetris game:
 * The game must allow shape types to respond differently to keyboard movements
 * The game must allow shape types to have different colors and cool effects
 * Efficiency at this stage is not the most important - the focus is Object Oriented programming in Java
+* All code will be managed in a shared Git repo here
 
 ## Target 1
 The initial target will be a Java Swing application running locally
