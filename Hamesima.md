@@ -21,4 +21,4 @@ The third target will be a web page that communicates with an application server
 
 ## Target 4
 The fourth target will be to port everything to JavaScript running in the browser, but allowing users to share and track high scores in a cloud database of choice
-(JavaScript + HTML + Database concepts = Cloud deployment)
+(JavaScript + HTML + Database concepts + Cloud deployment)
